@@ -5,7 +5,7 @@
 ## Om samlingen
 Material, innhold, formål, presentasjonsform, målgruppe
 
-##Korrespondanseutgivelser i HIS
+## Korrespondanseutgivelser i HIS
 
 ## Metadata
 ### Kodering
