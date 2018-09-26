@@ -1,7 +1,20 @@
-Welcome to the NorKorr wiki!
+# Welcome to the NorKorr wiki!
 
-Entry site to the Wiki.
+This is the entry site to the NorKorr-Wiki. A Wiki is, as the name indicates, a Wikipedia-like structure for storing information.
 
-Here we put general information that we want to share about the project with each other as well as general references to our collections, metadata standards etc.
+In the NorKorr-Wiki, we put **general information** which we want to share with each other about the project as well as general references to our collections, metadata standards etc.
 
-Create a "New Page" for every item.
+## How to use the Wiki
+
+* Create a "New Page" for every item.
+* Add the link to the page to this site under **Pages**.
+
+All Wiki Pages are written with Markdown. Markdown is a close relative to HTML but without the annoying tags </> Find a Markdown cheat-sheet here [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/).
+
+## Pages
+
+* Collections
+* *NB-Kilder*
+* *Henrik Ibsen Skrifter*
+* *Edvard Munch Tekster*
+* 
