@@ -14,7 +14,7 @@ All Wiki Pages are written with Markdown. Markdown is a close relative to HTML b
 ## Pages
 
 * Collections
-* *NB-Kilder*
-* *Henrik Ibsen Skrifter*
+* *[NB-Kilder](https://github.com/arockenberger/NorKorr/wiki/NB-Kilder)*
+* *[Henrik Ibsen Skrifter](https://github.com/arockenberger/NorKorr/wiki/Henrik-Ibsen-Skrifter-(HIS))*
 * *Edvard Munch Tekster*
 * 
