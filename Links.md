@@ -1,0 +1,7 @@
+# Other Correspondence Projects
+
+## Iohannes Dantiscus Correspondence
+
+[http://dantiscus.ibi.uw.edu.pl/?menu=ccor&f=ccor](http://dantiscus.ibi.uw.edu.pl/?menu=ccor&f=ccor)
+
+"Ioannes Dantiscus' Correspondence is a database containing inventory data on the entirety of Danticus' correspondence (sender, addressee, incipit, dating, data on the source, data on printed publications, facsimiles of the primary source). Some of the letters are also presented in a searchable full-text version. In future, once all the letters are made available in text form, this publication will be transformed into the Corpus of Ioannes Dantiscus' Correspondence."
