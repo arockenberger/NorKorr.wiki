@@ -1,6 +1,22 @@
-# Other Correspondence Projects
+# Links for Reference
 
-## Iohannes Dantiscus Correspondence
+## About CorrespSearch and CMIF
+
+### Correspsearch
+
+[https://correspsearch.net/index.xql](https://correspsearch.net/index.xql)
+
+### CMIF
+
+[https://correspsearch.net/index.xql?id=participate_cmi-format](https://correspsearch.net/index.xql?id=participate_cmi-format)
+
+* Convert CSV to CMIF with Python
+
+[https://github.com/saw-leipzig/csv2cmi](https://github.com/saw-leipzig/csv2cmi)
+
+## Other Correspondence Projects
+
+### Iohannes Dantiscus Correspondence
 
 [http://dantiscus.ibi.uw.edu.pl/?menu=ccor&f=ccor](http://dantiscus.ibi.uw.edu.pl/?menu=ccor&f=ccor)
 
