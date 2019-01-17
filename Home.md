@@ -8,6 +8,7 @@ In the NorKorr-Wiki, we put **general information** which we want to share with 
 
 * Create a "New Page" for every item.
 * Add the link to the page to this site under **Pages**.
+* Write your page in English, preferably.
 
 All Wiki Pages are written with Markdown. Markdown is a close relative to HTML but without the annoying tags </> Find a Markdown cheat-sheet here [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/).
 
