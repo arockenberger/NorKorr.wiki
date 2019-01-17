@@ -11,3 +11,5 @@ Material, innhold, formål, presentasjonsform, målgruppe
 ### Kodering
 ### TEI header
 ### Hva tagges, hva utlates
+
+## Ansvarlig kommer i våren
