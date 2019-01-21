@@ -19,3 +19,5 @@ Agendas of meetings of the NorKorr-team, in reverse-chronological order
   * Henrik-Ibsen-Skrifter
 
 * Other (please add if there is anything missing!)
+
+* Minutes of the meeting can be found [here](https://github.com/arockenberger/NorKorr/wiki/minutes)
