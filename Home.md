@@ -20,7 +20,7 @@ All Wiki Pages are written with Markdown. Markdown is a close relative to HTML b
   * [Edvard Munch Tekster](https://github.com/arockenberger/NorKorr/wiki/Munch)
   * [Collections at University of Bergen Library](https://github.com/arockenberger/NorKorr/wiki/Bergen)
   * [Collections at University of Trondheim Library](https://github.com/arockenberger/NorKorr/wiki/Trondheim)
-  * [Just Knut Qvigstad Brev6(https://github.com/arockenberger/NorKorr/wiki/Qvigstad)
+  * [Just Knut Qvigstad Brev](https://github.com/arockenberger/NorKorr/wiki/Qvigstad)
 
 * Communications
   * [Meetings](https://github.com/arockenberger/NorKorr/wiki/meetings)
