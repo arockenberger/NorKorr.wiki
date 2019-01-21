@@ -22,4 +22,4 @@ All Wiki Pages are written with Markdown. Markdown is a close relative to HTML b
 * Communications
   * [Meetings](https://github.com/arockenberger/NorKorr/wiki/meetings)
   * [Minutes](https://github.com/arockenberger/NorKorr/wiki/minutes)
-  * Project description, [1st draft](https://github.com/arockenberger/NorKorr/wiki/)
+  * Project description, [1st draft](https://github.com/arockenberger/NorKorr/wiki/Project-Draft)
