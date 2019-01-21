@@ -15,6 +15,7 @@ Agendas of meetings of the NorKorr-team, in reverse-chronological order
 * Collaborations & interests
   * Master student thesis (Universität Stuttgart, tyskland)
   * Wikimedia Norge (Wikidata-group)
+  * Norsk Lokalhistorisk Institutt
   * Nordeuropa-Institut at Humboldt-Universität zu Berlin, tyskland
   * Henrik-Ibsen-Skrifter
 
