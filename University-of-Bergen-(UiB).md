@@ -1,6 +1,6 @@
-# Titel
+# University of Bergen (UiB)
 ## Nettsted
-## Om samlingen
+## Om samlingen(e)
 Material, innhold, formål, presentasjonsform, målgruppe
 ## Korrespondanseutgivelser i 
 ### 
