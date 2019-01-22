@@ -33,3 +33,8 @@
 ### Networking the Republic of Letters, 1550–1750
 
 [http://www.culturesofknowledge.org/](http://www.culturesofknowledge.org/)
+
+### Electronic Enlightenment Scholarly Edition of Correspondence – EESEC
+
+[http://www.e-enlightenment.com/info/content/](http://www.e-enlightenment.com/info/content/)
+
