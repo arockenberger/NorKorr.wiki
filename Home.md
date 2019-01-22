@@ -15,18 +15,18 @@ All Wiki Pages are written with Markdown. Markdown is a close relative to HTML b
 ## Pages
 
 * Institutions
-  * [National Library of Norway](https://github.com/arockenberger/NorKorr/wiki/National-Library-of-Norway-(NB))
   * [Munch Museum](https://github.com/arockenberger/NorKorr/wiki/Munch-Museum)
-  * [University of Bergen Library](https://github.com/arockenberger/NorKorr/wiki/University-of-Bergen-(UiB))
+  * [National Library of Norway](https://github.com/arockenberger/NorKorr/wiki/National-Library-of-Norway-(NB))
   * [Norwegian University of Science and Technology](https://github.com/arockenberger/NorKorr/wiki/Norwegian-University-of-Science-and-Technology-(NTNU))
   * [The Artic University of Norway](https://github.com/arockenberger/NorKorr/wiki/The-Artic-University-of-Norway-(UiT))
+  * [University of Bergen Library](https://github.com/arockenberger/NorKorr/wiki/University-of-Bergen-(UiB))
   
 * Cases
-  * [Letters from Camilla Collett](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-from-Camilla-Collett-(NB))
-  * [Letters from Just Knud Qvigstad (UiT)](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-from-Just-Knud-Qvigstad-(UiT))
-  * [Correspondence Collections of The Royal Norwegian Society for Sciences and Letters (NTNU)](https://github.com/arockenberger/NorKorr/wiki/Case:-Correspondence-Collections-of-The-Royal-Norwegian-Society-for-Sciences-and-Letters-(NTNU))
   * [Letters to and from Edvard Munch](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-to-and-from-Edvard-Munch)
-  * [The Letter Collections at University of Bergen Library](https://github.com/arockenberger/NorKorr/wiki/Case:-The-Letter-Collections-at-University-of-Bergen-Library)
+  * [Letters from Camilla Collett (NB)](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-from-Camilla-Collett-(NB))
+  * [Correspondence Collections of The Royal Norwegian Society for Sciences and Letters (NTNU)](https://github.com/arockenberger/NorKorr/wiki/Case:-Correspondence-Collections-of-The-Royal-Norwegian-Society-for-Sciences-and-Letters-(NTNU))
+  * [Letters from Just Knud Qvigstad (UiT)](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-from-Just-Knud-Qvigstad-(UiT))
+  * [The Letter Collections at University of Bergen Library (UiB)](https://github.com/arockenberger/NorKorr/wiki/Case:-The-Letter-Collections-at-University-of-Bergen-Library)
 
 * Communications
   * [Meetings](https://github.com/arockenberger/NorKorr/wiki/meetings)
