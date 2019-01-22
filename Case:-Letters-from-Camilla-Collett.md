@@ -11,4 +11,4 @@ The National Library of Norway has approximately 1.000 letters written by the No
 - [Letters 1841-51, CMIF-file](NorKorr/data/collett_1841-51_CMIF.xml)
       
 ### Encoding
-TEI P5
+TEI P5 XML
