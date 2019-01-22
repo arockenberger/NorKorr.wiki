@@ -14,13 +14,18 @@ All Wiki Pages are written with Markdown. Markdown is a close relative to HTML b
 
 ## Pages
 
-* Collections
-  * [NB-Kilder](https://github.com/arockenberger/NorKorr/wiki/NB-Kilder)
-  * [Henrik Ibsen Skrifter](https://github.com/arockenberger/NorKorr/wiki/Henrik-Ibsen-Skrifter-(HIS))
+* Institutions
+  * [National Library of Norway](https://github.com/arockenberger/NorKorr/wiki/NB-Kilder)
   * [Edvard Munch Tekster](https://github.com/arockenberger/NorKorr/wiki/Munch)
   * [Collections at University of Bergen Library](https://github.com/arockenberger/NorKorr/wiki/Bergen)
   * [Collections at University of Trondheim Library](https://github.com/arockenberger/NorKorr/wiki/Trondheim)
-  * [Just Knut Qvigstad Brev](https://github.com/arockenberger/NorKorr/wiki/Qvigstad)
+  
+* Cases
+  * [Letters from Camilla Collett](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-from-Camilla-Collett-(NB))
+  * [Letters from Just Knud Qvigstad (UiT)](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-from-Just-Knud-Qvigstad-(UiT))
+  * [Correspondence-Collections-of-The-Royal-Norwegian-Society-for-Sciences-and-Letters (NTNU)](https://github.com/arockenberger/NorKorr/wiki/Case:-Correspondence-Collections-of-The-Royal-Norwegian-Society-for-Sciences-and-Letters-(NTNU))
+  * [Letters to and from Edvard Munch](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-to-and-from-Edvard-Munch)
+  * [The Letter Collections at University of Bergen Library](https://github.com/arockenberger/NorKorr/wiki/Case:-The-Letter-Collections-at-University-of-Bergen-Library)
 
 * Communications
   * [Meetings](https://github.com/arockenberger/NorKorr/wiki/meetings)
