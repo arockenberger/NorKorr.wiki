@@ -1,4 +1,4 @@
-# Titel
+# Munch Museum
 ## Nettsted
 ## Om samlingen
 Material, innhold, formål, presentasjonsform, målgruppe
