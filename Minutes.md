@@ -4,7 +4,7 @@ Minutes of meetings of the NorKorr-team, in reverse-chronological order
 * Participating: <!-- use GitHub usernames -->
 * Agenda can be found [here](https://github.com/arockenberger/NorKorr/wiki/meetings)
 
-# When?
+# Monday, September 17, 2018 (9.30–16.30 CEST)
 * correspSearch: koster ingenting!
 
 * NorKorr-materiale: Hva slags tabell trenger vi? Hvilke opplysninger har/trenger vi?
