@@ -4,6 +4,12 @@ Agendas of meetings of the NorKorr-team, in reverse-chronological order
 * Information about the upcoming DHN2019 conference
   * Walk-through of poster presentation and poster slam
   * Final version of paper (due Feb 10, 2019) & publication details
+    * Requirements for camera-ready version of the papers (conference proceedings):
+    * All papers must have between 5 and 16 pages including references.
+    * Apart from the length of the paper, you must follow the remaining submission guidelines from LNCS,
+available in the following website.
+    * We recommend to use available templates. There are templates for MS Word and LaTeX.
+    * You must upload the paper in PDF format by February 10.
   * Poster: content, design etc.
   * Who does what
 
