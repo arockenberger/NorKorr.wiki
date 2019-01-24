@@ -38,3 +38,9 @@
 
 [http://www.e-enlightenment.com/info/content/](http://www.e-enlightenment.com/info/content/)
 
+### Letter Collection and Edition at the Norwegian Institute of Local History – NLI-wiki
+
+[Correspondence Kleiven-Prestgard](https://lokalhistoriewiki.no/wiki/Kategori:Brevsamling_Kleiven-Prestgard)
+
+[Overview over other letter and correspondence collections](https://lokalhistoriewiki.no/wiki/Kategori:Brevsamlinger)
+
