@@ -29,7 +29,7 @@ At the moment, there is only one category, "General". If you want to add another
 ` descriptions:`<br/>
 `   - cat: jekyll`<br/>
 `     desc: "Posts describing Jekyll setup techniques."`<br/>
-``
+``<br/>
 `   - cat: general`<br/>
 `    desc: "Posts of general nature"`<br/>
 
