@@ -15,23 +15,23 @@ Here's a [cheat sheet](http://nestacms.com/docs/creating-content/markdown-cheat-
 ## Use a Header
 It has to have a "header" that looks like this:
 
-` ---`
-` layout: post`
-` title:  "A Catchy Title For The Blogpost"`
-` date:   YYYY-MM-DD`
-` author: Firstname Familyname`
-` categories: General`
+` ---`<br/>
+` layout: post`<br/>
+` title:  "A Catchy Title For The Blogpost"`<br/>
+` date:   YYYY-MM-DD`<br/>
+` author: Firstname Familyname`<br/>
+` categories: General`<br/>
 `---`
 ## Categories
 At the moment, there is only one category, "General". If you want to add another category, you need to add it to the _config.yml file. Open the file and scroll to line 58, where it says:
 
-` # Category descriptions (for archive pages)`
-` descriptions:`
-`   - cat: jekyll`
-`     desc: "Posts describing Jekyll setup techniques."`
+` # Category descriptions (for archive pages)`<br/>
+` descriptions:`<br/>
+`   - cat: jekyll`<br/>
+`     desc: "Posts describing Jekyll setup techniques."`<br/>
 ``
-`   - cat: general`
-`    desc: "Posts of general nature"`
+`   - cat: general`<br/>
+`    desc: "Posts of general nature"`<br/>
 
 and add another category following the pattern. Keep descriptions short and precise.
 
