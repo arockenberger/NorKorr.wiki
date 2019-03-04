@@ -9,4 +9,4 @@ Kleiven and Prestgard met as youngsters and both went to Telemark Folkehøgskule
 To be added.
       
 ### Encoding
-F.eks. TEI P5 XML, see [https://...)
+
