@@ -27,6 +27,7 @@ All Wiki Pages are written with Markdown. Markdown is a close relative to HTML b
   * [Correspondence Collections of The Royal Norwegian Society for Sciences and Letters (NTNU)](https://github.com/arockenberger/NorKorr/wiki/Case:-Correspondence-Collections-of-The-Royal-Norwegian-Society-for-Sciences-and-Letters-(NTNU))
   * [Letters from Just Knud Qvigstad (UiT)](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-from-Just-Knud-Qvigstad-(UiT))
   * [The Letter Collections at University of Bergen Library (UiB)](https://github.com/arockenberger/NorKorr/wiki/Case:-The-Letter-Collections-at-University-of-Bergen-Library)
+  * [Letters to and from Ivar Kleiven and Kristian Prestgard (NB)](https://github.com/arockenberger/NorKorr/wiki/Case:-Letters-to-and-from-Ivar-Kleiven--and-Kristian-Prestgard--(NB))
 
 * Communications
   * [Meetings](https://github.com/arockenberger/NorKorr/wiki/meetings)
