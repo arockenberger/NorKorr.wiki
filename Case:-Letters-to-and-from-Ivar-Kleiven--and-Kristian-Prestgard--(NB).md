@@ -5,6 +5,8 @@ The Local History Wiki (LW) at the National Library of Norway (NB) has published
 
 Kleiven and Prestgard met as youngsters and both went to Telemark Folkehøgskule 1885–86. As adults Kleiven lived in Vågå, whereas Prestgard moved to Denmark and later to the United States. They only met once during these years, but continued their friendship through the letters, where they write about public as well as everyday life. The letters are also interesting due to how the two men use different dialects thoughout the period. 
 
+* [The letters at The Local History Wiki](https://lokalhistoriewiki.no/wiki/Kategori:Brevsamling_Kleiven-Prestgard). 
+
 ## Metadata
 To be added.
       
