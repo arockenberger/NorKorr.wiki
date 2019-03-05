@@ -5,6 +5,9 @@ The Local History Wiki, one of the websites of the National Library of Norway, h
 
 * [Table of contents at The Local History Wiki](https://lokalhistoriewiki.no/wiki/Kjeldearkiv:Liste_over_Norgesbrev) 
 * Braut, Else and Ragnhild Holden Hoff: [Brev hjemmefra](https://urn.nb.no/URN:NBN:no-nb_digibok_2010052003096). Solum, 1997 
+* Essays on the collection:
+  * Alsvik, Ola: «Brev fra Norge til Amerika - kilder til norsk lokalhistorie?» Heimen 3/1994
+  * Granrud, Bente: «Norgesbrev som kilde til kvinnehistorie og hverdagsliv» Heimen 2/1999
 
 ## Metadata
 To be added.
