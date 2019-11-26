@@ -1,5 +1,11 @@
 Agendas of meetings of the NorKorr-team, in reverse-chronological order
 
+# Wednesday, November 27, 2019 (11:20–12:30 CEST)
+*As part of the informal "filologlunsj", a get together of a small group of edition philologists*
+* Status Quo of NorKorr: what has been done so far, achievements, obstacles
+  * Importing correspondence metadata from Lokalhistoriewiki
+* Ideas for the future, funding, expansion, next steps
+
 # Thursday, January 24, 2019 (12–13 CEST)
 * Information about the upcoming DHN2019 conference
   * Walk-through of poster presentation and poster slam
@@ -7,10 +13,10 @@ Agendas of meetings of the NorKorr-team, in reverse-chronological order
     * Requirements for camera-ready version of the papers (conference proceedings):
     * All papers must have between 5 and 16 pages including references.
     * Apart from the length of the paper, you must follow the remaining submission guidelines from LNCS,
-available in the following website.
-    * We recommend to use available templates. There are templates for MS Word and LaTeX.
+available on the following website.
+    * We recommend using available templates. There are templates for MS Word and LaTeX.
     * You must upload the paper in PDF format by February 10.
-  * Poster: content, design etc.
+  * Poster: content, design, etc.
   * Who does what
 
 * Status Quo of NorKorr
@@ -19,10 +25,10 @@ available in the following website.
   * Shared [bibliography](https://www.zotero.org/groups/2214573/norkorr) on [Zotero.org](https://www.zotero.org/)
 
 * Collaborations & interests
-  * Master student thesis (Universität Stuttgart, tyskland)
+  * Master student thesis (Universität Stuttgart, Tyskland)
   * Wikimedia Norge (Wikidata-group)
   * Norsk Lokalhistorisk Institutt
-  * Nordeuropa-Institut at Humboldt-Universität zu Berlin, tyskland
+  * Nordeuropa-Institut at Humboldt-Universität zu Berlin, Tyskland
   * Henrik-Ibsen-Skrifter
 
 * Other (please add if there is anything missing!)
